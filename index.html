@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fffdf9">
+  <meta name="description" content="Dapur EBA menyajikan risol homemade di Jogja, diproduksi setiap hari. Pesan Risol Mayo, Rogut, dan Sayur Ayam Pedas.">
+  <link rel="icon" type="image/png" href="./Risol%20Mayo%20Dapur%20EBA%20Logo.png">
+  <title>Dapur EBA | Risol Homemade Jogja</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] },
+          colors: {
+            cream: '#FFFDF9',
+            ink: '#1F2937',
+            amber: { 500: '#F59E0B', 600: '#D97706' }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background: #fffdf9; }
+    .hero-pattern {
+      background-image: radial-gradient(#f59e0b 0.8px, transparent 0.8px);
+      background-size: 19px 19px;
+    }
+  </style>
+</head>
+<body class="font-sans text-ink antialiased">
+  <header class="sticky top-0 z-50 border-b border-amber-100/80 bg-cream/95 backdrop-blur">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8" aria-label="Navigasi utama">
+      <a href="#" class="flex items-center gap-2.5" aria-label="Dapur EBA, beranda">
+        <img class="h-10 w-10 rounded-2xl object-cover shadow-sm" src="./Risol%20Mayo%20Dapur%20EBA%20Logo.png" alt="Logo Dapur EBA">
+        <span class="text-lg font-extrabold tracking-tight">Dapur <span class="text-amber-600">EBA</span></span>
+      </a>
+      <div class="hidden items-center gap-8 text-sm font-semibold text-slate-600 sm:flex">
+        <a class="transition hover:text-amber-600" href="#">Beranda</a>
+        <a class="transition hover:text-amber-600" href="#menu">Menu</a>
+        <a class="transition hover:text-amber-600" href="#lokasi">Lokasi</a>
+      </div>
+      <a href="https://api.whatsapp.com/send/?phone=6285876951076&amp;text=Halo%20Dapur%20EBA%2C%20saya%20ingin%20memesan%20risol&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" class="rounded-full bg-amber-500 px-5 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-amber-600 focus:outline-none focus:ring-4 focus:ring-amber-200">
+        Pesan WA
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="relative overflow-hidden">
+      <div class="hero-pattern pointer-events-none absolute -right-20 -top-20 h-80 w-80 rounded-full opacity-[0.12]"></div>
+      <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 py-14 sm:px-8 sm:py-20 lg:grid-cols-2 lg:gap-16 lg:py-24">
+        <div class="relative z-10">
+          <div class="mb-6 flex flex-wrap gap-2">
+            <span class="inline-flex items-center gap-2 rounded-full border border-amber-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm">
+              <span aria-hidden="true">⭐</span>
+              <span>5.0 (47 Ulasan) di Google Maps</span>
+            </span>
+            <span class="inline-flex items-center gap-2 rounded-full border border-amber-200 bg-amber-50 px-4 py-2 text-sm font-semibold text-amber-800">
+              <span aria-hidden="true">✓</span> Halal <span aria-hidden="true">•</span> Produksi Setiap Hari
+            </span>
+          </div>
+          <h1 class="max-w-2xl text-4xl font-extrabold leading-[1.13] tracking-tight sm:text-5xl lg:text-[3.55rem]">
+            Dapur EBA <span class="text-amber-600">| Risol Homemade Jogja</span>
+          </h1>
+          <p class="mt-6 max-w-xl text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
+            Risol homemade segar setiap hari di Tlogoadi, Sleman—teman santai, sarapan, dan acara spesial.
+          </p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a href="#menu" class="inline-flex items-center justify-center rounded-full bg-amber-500 px-7 py-3.5 font-bold text-white shadow-lg shadow-amber-500/20 transition hover:-translate-y-0.5 hover:bg-amber-600">
+              Lihat Menu <span class="ml-2" aria-hidden="true">↓</span>
+            </a>
+            <a id="pesan" href="https://api.whatsapp.com/send/?phone=6285876951076&amp;text=Halo%20Dapur%20EBA%2C%20saya%20ingin%20memesan%20risol&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-full border border-amber-200 bg-white px-7 py-3.5 font-bold text-ink transition hover:border-amber-400 hover:bg-amber-50">
+              <span aria-hidden="true">💬</span> Pesan via WhatsApp
+            </a>
+          </div>
+          <p class="mt-4 text-sm font-semibold leading-6 text-amber-700">Melayani Kurir Lokal, Ojek Online, &amp; Luar Kota via PAXEL</p>
+          <p class="mt-6 text-sm leading-6 text-slate-500">
+            <span class="font-semibold text-slate-700">Buka mulai 07.00 pagi</span>
+            <span class="mx-1.5 text-amber-500">•</span> Harga menu tersedia via WhatsApp
+          </p>
+        </div>
+
+        <div class="relative mx-auto w-full max-w-xl">
+          <div class="absolute -left-5 -top-5 h-24 w-24 rounded-full bg-amber-200/60 blur-2xl"></div>
+          <div class="absolute -bottom-6 -right-5 h-32 w-32 rounded-full bg-orange-200/60 blur-2xl"></div>
+          <div class="relative overflow-hidden rounded-[2rem] border-8 border-white bg-amber-100 shadow-2xl shadow-amber-900/10">
+            <img
+              class="aspect-[4/3] w-full object-cover"
+              src="aset/3.jpg"
+              alt="Risol goreng Dapur EBA siap dinikmati"
+              fetchpriority="high"
+            >
+            <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between rounded-2xl bg-white/95 p-4 shadow-lg backdrop-blur">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-amber-600">Fresh from the kitchen</p>
+                <p class="mt-1 font-extrabold">Hangat, gurih, bikin nagih</p>
+              </div>
+              <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-amber-100 text-xl" aria-hidden="true">😋</span>
+            </div>
+          </div>
+          <div class="absolute -right-2 top-7 rounded-2xl bg-white px-4 py-3 shadow-lg sm:-right-5">
+            <p class="text-sm font-extrabold">Dibuat fresh</p>
+            <p class="text-xs text-slate-500">setiap hari ✨</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-y border-amber-100 bg-white/70">
+      <div class="mx-auto grid max-w-7xl gap-8 px-5 py-10 sm:px-8 md:grid-cols-3 md:gap-6 md:py-12">
+        <article class="flex items-start gap-4">
+          <span class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-amber-100 text-xl" aria-hidden="true">🌅</span>
+          <div><h2 class="font-bold">Dibuat Segar Setiap Hari</h2><p class="mt-1 text-sm leading-6 text-slate-500">Dibuat homemade untuk menemani harimu.</p></div>
+        </article>
+        <article class="flex items-start gap-4">
+          <span class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-orange-100 text-xl" aria-hidden="true">🧀</span>
+          <div><h2 class="font-bold">Isian Mayo Lumer &amp; Kulit Renyah</h2><p class="mt-1 text-sm leading-6 text-slate-500">Gurih dan creamy dalam setiap gigitan.</p></div>
+        </article>
+        <article class="flex items-start gap-4">
+          <span class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-yellow-100 text-xl" aria-hidden="true">🧡</span>
+          <div><h2 class="font-bold">Tanya Harga via WhatsApp</h2><p class="mt-1 text-sm leading-6 text-slate-500">Hubungi kami untuk info harga dan pemesanan.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="menu" class="scroll-mt-24 px-5 py-16 sm:px-8 sm:py-20">
+      <div class="mx-auto max-w-7xl">
+        <div class="mx-auto mb-10 max-w-2xl text-center sm:mb-12">
+          <span class="text-sm font-extrabold uppercase tracking-[0.18em] text-amber-600">Pilihan favorit</span>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Menu Andalan Dapur EBA</h2>
+          <p class="mt-4 leading-7 text-slate-600">Temukan camilan favoritmu—enak dinikmati sendiri, makin seru untuk berbagi.</p>
+        </div>
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="group overflow-hidden rounded-3xl border border-amber-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl hover:shadow-amber-900/5">
+            <img class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" src="aset/2.jpg" alt="Foto produk Risol Mayo Dapur EBA" loading="lazy">
+            <div class="p-5">
+              <div class="flex items-start justify-between gap-2"><h3 class="font-extrabold">Risol Mayo</h3><span class="whitespace-nowrap rounded-full bg-amber-50 px-2.5 py-1 text-xs font-bold text-amber-700">Favorit</span></div>
+              <p class="mt-2 min-h-12 text-sm leading-6 text-slate-500">Kulit renyah dengan isian mayo yang gurih dan creamy.</p>
+              <div class="mt-4 flex items-center justify-between gap-2"><span class="font-bold text-sm text-slate-600">Tanya Harga via WA</span><a data-menu="Risol Mayo" href="https://api.whatsapp.com/send/?phone=6285876951076" target="_blank" rel="noopener noreferrer" class="rounded-full bg-amber-500 px-4 py-2 text-sm font-bold text-white transition hover:bg-amber-600">Pesan</a></div>
+            </div>
+          </article>
+          <article class="group overflow-hidden rounded-3xl border border-amber-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl hover:shadow-amber-900/5">
+            <img class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" src="aset/1.jpg" alt="Foto produk Risol Rogut Dapur EBA" loading="lazy">
+            <div class="p-5">
+              <h3 class="font-extrabold">Risol Rogut</h3>
+              <p class="mt-2 min-h-12 text-sm leading-6 text-slate-500">Isian rogut gurih nan lembut dibalut kulit risol renyah.</p>
+              <div class="mt-4 flex items-center justify-between gap-2"><span class="font-bold text-sm text-slate-600">Tanya Harga via WA</span><a data-menu="Risol Rogut" href="https://api.whatsapp.com/send/?phone=6285876951076" target="_blank" rel="noopener noreferrer" class="rounded-full bg-amber-500 px-4 py-2 text-sm font-bold text-white transition hover:bg-amber-600">Pesan</a></div>
+            </div>
+          </article>
+          <article class="group overflow-hidden rounded-3xl border border-amber-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl hover:shadow-amber-900/5">
+            <img class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" src="aset/4.jpg" alt="Foto produk Risol Sayur Ayam Pedas Dapur EBA" loading="lazy">
+            <div class="p-5">
+              <h3 class="font-extrabold">Risol Sayur Ayam Pedas</h3>
+              <p class="mt-2 min-h-12 text-sm leading-6 text-slate-500">Paduan sayur dan ayam berbumbu pedas dalam balutan renyah.</p>
+              <div class="mt-4 flex items-center justify-between gap-2"><span class="font-bold text-sm text-slate-600">Tanya Harga via WA</span><a data-menu="Risol Sayur Ayam Pedas" href="https://api.whatsapp.com/send/?phone=6285876951076" target="_blank" rel="noopener noreferrer" class="rounded-full bg-amber-500 px-4 py-2 text-sm font-bold text-white transition hover:bg-amber-600">Pesan</a></div>
+            </div>
+          </article>
+        </div>
+        <p class="mt-6 text-center text-xs leading-5 text-slate-500">Harga dapat ditanyakan langsung melalui WhatsApp.</p>
+      </div>
+    </section>
+
+    <section id="lokasi" class="scroll-mt-24 bg-amber-50/80 px-5 py-16 sm:px-8 sm:py-20">
+      <div class="mx-auto grid max-w-7xl gap-10 lg:grid-cols-2 lg:items-center">
+        <div>
+          <span class="text-sm font-extrabold uppercase tracking-[0.18em] text-amber-600">Mampir atau pesan</span>
+          <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Temukan Dapur EBA</h2>
+          <p class="mt-4 max-w-xl leading-7 text-slate-600">Kami siap menyambutmu dengan camilan homemade hangat di Tlogoadi, Sleman.</p>
+          <div class="mt-8 space-y-5">
+            <div class="flex gap-4">
+              <span class="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-white text-lg shadow-sm" aria-hidden="true">📍</span>
+              <div><h3 class="font-bold">Alamat</h3><p class="mt-1 leading-6 text-slate-600">788Q+X29, Toragan, Tlogoadi, Kec. Mlati,<br class="hidden sm:block"> Kabupaten Sleman, DIY 55286</p></div>
+            </div>
+            <div class="flex gap-4">
+              <span class="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-white text-lg shadow-sm" aria-hidden="true">🕖</span>
+              <div><h3 class="font-bold">Jam operasional</h3><p class="mt-1 text-slate-600">Buka mulai 07.00 pagi</p></div>
+            </div>
+            <div class="flex gap-4">
+              <span class="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-white text-lg shadow-sm" aria-hidden="true">🚚</span>
+              <div><h3 class="font-bold">Layanan pengiriman</h3><p class="mt-1 leading-6 text-slate-600">Kurir Lokal • Ojek Online • Luar Kota via PAXEL</p></div>
+            </div>
+          </div>
+          <div class="mt-8 flex flex-wrap items-center gap-3">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Risol+Mayo+Dapur+EBA%2C+788Q%2BX29%2C+Toragan%2C+Tlogoadi%2C+Mlati%2C+Sleman%2C+Yogyakarta" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3.5 font-bold text-white transition hover:bg-slate-700">
+              <span aria-hidden="true">↗</span> Buka di Google Maps
+            </a>
+            <a href="https://www.instagram.com/dapur.eba/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full border border-amber-200 bg-white px-5 py-3.5 font-bold text-amber-800 transition hover:bg-amber-100">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+              </svg>
+              @dapur.eba
+            </a>
+          </div>
+        </div>
+        <a class="group relative flex min-h-72 overflow-hidden rounded-[2rem] border-8 border-white bg-[#eaf0e5] shadow-xl shadow-amber-900/10 sm:min-h-96" href="https://www.google.com/maps/search/?api=1&amp;query=Risol+Mayo+Dapur+EBA%2C+788Q%2BX29%2C+Toragan%2C+Tlogoadi%2C+Mlati%2C+Sleman%2C+Yogyakarta" target="_blank" rel="noopener noreferrer" aria-label="Lihat lokasi Dapur EBA di Google Maps">
+          <svg class="absolute inset-0 h-full w-full transition duration-500 group-hover:scale-105" viewBox="0 0 800 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="800" height="520" fill="#eaf0e5"/>
+            <path d="M-30 70 210 135l165-86 175 100 280-80M-50 390l210-80 120 62 180-115 180 55 190-87M115-30l40 165-56 134 94 119-36 169M595-25 535 128l66 125-80 124 55 183" fill="none" stroke="#d4e2ca" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M-30 70 210 135l165-86 175 100 280-80M-50 390l210-80 120 62 180-115 180 55 190-87M115-30l40 165-56 134 94 119-36 169M595-25 535 128l66 125-80 124 55 183" fill="none" stroke="#fbfcf8" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="m256 236 75-38 61 38-25 68-81 17-44-35zM500 335l58-33 38 39-23 62-63-4-25-30z" fill="#d9e8d2"/>
+            <path d="M365 20c-43 0-78 35-78 78 0 58 78 132 78 132s78-74 78-132c0-43-35-78-78-78Z" fill="#d97706"/>
+            <circle cx="365" cy="98" r="28" fill="#fffdf9"/>
+            <path d="M365 79c-10 0-18 8-18 18 0 14 18 33 18 33s18-19 18-33c0-10-8-18-18-18Z" fill="#f59e0b"/>
+          </svg>
+          <span class="relative z-10 m-auto rounded-2xl bg-white/95 px-5 py-4 text-center shadow-lg backdrop-blur">
+            <span class="block text-2xl" aria-hidden="true">📍</span>
+            <span class="mt-1 block font-extrabold">Toragan, Tlogoadi</span>
+            <span class="mt-1 block text-sm text-slate-500">Ketuk untuk buka Google Maps ↗</span>
+          </span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-amber-100 bg-white px-5 py-7 sm:px-8">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 text-center sm:flex-row sm:text-left">
+      <div>
+        <p class="font-bold">Dapur EBA <span class="font-normal text-slate-400">| Risol Homemade Jogja · Toragan, Sleman</span></p>
+        <p class="mt-1 text-xs text-slate-500">Kurir Lokal • Ojek Online • Luar Kota via PAXEL</p>
+      </div>
+      <div class="flex flex-col items-center gap-2 sm:items-end">
+        <a class="inline-flex items-center gap-2 text-sm font-semibold text-amber-700 hover:text-amber-800" href="https://www.instagram.com/dapur.eba/" target="_blank" rel="noopener noreferrer">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+          @dapur.eba di Instagram
+        </a>
+        <p class="text-xs text-slate-500">Sample website dibuat oleh <span class="font-semibold text-slate-700">ARS. Web</span> (<a class="underline decoration-amber-400 underline-offset-2 hover:text-amber-700" href="https://web.arsfam.my.id" target="_blank" rel="noopener noreferrer">web.arsfam.my.id</a>)</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const whatsappNumber = '6285876951076';
+    document.querySelectorAll('[data-menu]').forEach((link) => {
+      const menuName = link.dataset.menu;
+      const message = `Halo Dapur EBA, saya ingin pesan ${menuName}`;
+      link.href = `https://api.whatsapp.com/send/?phone=${whatsappNumber}&text=${encodeURIComponent(message)}&type=phone_number&app_absent=0`;
+    });
+  </script>
+</body>
+</html>
